@@ -1,0 +1,6 @@
+#include <iostream>
+
+int main() {
+    std::cout << "Hola Mundo y profe!" << std::endl;
+    return 0;
+}
